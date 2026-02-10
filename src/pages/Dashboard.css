@@ -1,0 +1,56 @@
+.dashboard {
+  padding: 40px;
+  font-family: Arial, sans-serif;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.card p {
+  font-size: 28px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.encroached {
+  border-left: 6px solid #e74c3c;
+}
+
+.unused {
+  border-left: 6px solid #95a5a6;
+}
+
+.legal {
+  border-left: 6px solid #2ecc71;
+}
+
+.view-map-btn {
+  padding: 12px 20px;
+  font-size: 16px;
+  background: #34495e;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.view-map-btn:hover {
+  background: #2c3e50;
+}

@@ -1,0 +1,78 @@
+{
+  "type": "FeatureCollection",
+  "name": "csidc_allotment_plots",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "CSIDC_101",
+      "properties": {
+        "plot_id": "CSIDC_101",
+        "industrial_area": "Urla Industrial Area",
+        "allotted_area_sqm": 1200,
+        "industrial_use": "Manufacturing",
+        "allotment_year": 2018,
+        "status_expected": "LEGAL"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [81.63721417006076, 21.303059906627553],
+            [81.63721417006076, 21.30193651844597],
+            [81.63801542506377, 21.30193651844597],
+            [81.63801542506377, 21.303059906627553],
+            [81.63721417006076, 21.303059906627553]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CSIDC_102",
+      "properties": {
+        "plot_id": "CSIDC_102",
+        "industrial_area": "Urla Industrial Area",
+        "allotted_area_sqm": 800,
+        "industrial_use": "Warehouse",
+        "allotment_year": 2019,
+        "status_expected": "ENCROACHED"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [81.63657777996463, 21.302840028064793],
+            [81.63698229708592, 21.302840028064793],
+            [81.63698229708592, 21.30339084834695],
+            [81.63657777996463, 21.30339084834695],
+            [81.63657777996463, 21.302840028064793]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "CSIDC_103",
+      "properties": {
+        "plot_id": "CSIDC_103",
+        "industrial_area": "Urla Industrial Area",
+        "allotted_area_sqm": 1500,
+        "industrial_use": "Textile Processing",
+        "allotment_year": 2020,
+        "status_expected": "UNUSED"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [81.63648280130991, 21.302789797931027],
+            [81.63648280130991, 21.301604802163936],
+            [81.63710124570497, 21.301604802163936],
+            [81.63710124570497, 21.302789797931027],
+            [81.63648280130991, 21.302789797931027]
+          ]
+        ]
+      }
+    }
+  ]
+}
